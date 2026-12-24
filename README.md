@@ -2,6 +2,8 @@
 
 A simple electronic password lock built with **74LS logic ICs**. No microcontroller and no programming needed.
 
+![Circuit Diagram](circuit_pic.png)
+
 ---
 
 ## 📌 How It Works
