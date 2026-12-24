@@ -1,10 +1,5 @@
 # 🔐 4-Bit Digital Password Lock System
 
-![Logic](https://img.shields.io/badge/Logic-74LS%20TTL-blue)
-![Supply](https://img.shields.io/badge/Supply-%2B5V%20DC-green)
-![Type](https://img.shields.io/badge/Type-Hardware%20Only-orange)
-![Course](https://img.shields.io/badge/Course-Digital%20Logic%20Design-purple)
-
 A simple electronic password lock built with **74LS logic ICs**. No microcontroller and no programming needed.
 
 ---
