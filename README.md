@@ -111,10 +111,9 @@ The other side of each switch and button connects to +5V.
 ```text
 4-bit-digital-password-lock/
 ├── README.md
-├── docs/
-│   └── 4-Bit_Digital_Password_Lock_System_Final_Report.docx
-└── images/
-    └── circuit_pic.png
+├── doc_dld_proj.pdf
+├── DLD_Proj_final.circ
+└── circuit_pic.png
 ```
 
 ---
